@@ -29,16 +29,6 @@ banco/
 └── inserts_teste.sql → dados de exemplo
 ```
 
-## ▶️ Como rodar
-1. Instale o **JDK 17+**, o **PostgreSQL** e o **NetBeans**
-2. No pgAdmin, crie um banco chamado `projeto_final` e rode `banco/script.sql` e depois `banco/inserts_teste.sql`
-3. Configure as variáveis de ambiente com o usuário e a senha do seu PostgreSQL:
-   - `DB_USUARIO` (padrão: `postgres`)
-   - `DB_SENHA`
-   
-   > No NetBeans: botão direito no projeto → **Properties → Run → Environment**
-4. Abra o projeto no NetBeans (**File → Open Project**), faça **Clean and Build** e rode com **F6**
-5. Entre com o usuário de teste: **admin / admin**
 
 ## 👩‍💻 Autora
 Feito por **Letícia** — [GitHub](https://github.com/leticiapgilioti)
